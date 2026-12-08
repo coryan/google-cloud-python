@@ -62,7 +62,7 @@
   "packages/google-cloud-certificate-manager": "1.16.0",
   "packages/google-cloud-ces": "0.7.4",
   "packages/google-cloud-channel": "1.29.0",
-  "packages/google-cloud-chronicle": "0.6.4",
+  "packages/google-cloud-chronicle": "0.6.5",
   "packages/google-cloud-cloudcontrolspartner": "0.6.1",
   "packages/google-cloud-cloudsecuritycompliance": "0.8.1",
   "packages/google-cloud-commerce-consumer-procurement": "0.6.1",

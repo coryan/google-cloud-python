@@ -734,7 +734,7 @@ libraries:
       metadata_name_override: cloudchannel
       default_version: v1
   - name: google-cloud-chronicle
-    version: 0.6.4
+    version: 0.6.5
     apis:
       - path: google/cloud/chronicle/v1
     python:
